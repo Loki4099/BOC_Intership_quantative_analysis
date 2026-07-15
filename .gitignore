@@ -1,0 +1,27 @@
+# Licensed and local datasets
+*.xlsx
+*.xls
+*.csv
+*.parquet
+*.feather
+*.pkl
+
+# Third-party research material and personal documents
+third_party_material/
+onboarding_material/
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Local output and editor files
+output/
+outputs/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
